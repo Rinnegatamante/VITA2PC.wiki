@@ -5,7 +5,6 @@
 | PCSB00074  | **Assassin's Creed III: Liberation**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png) | Unknown
 | PCSB00079  | **Rayman Origins**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/yes.png) | 960x544
 | PCSB00183  | **Need for Speed: Most Wanted**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/yes.png) | 960x544
-| PCSB00560  | **Minecraft**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png) | Unknown
 | PCSB00830  | **Sword Art Online: Lost Song**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/yes.png) | 960x544
 | PCSB00861  | **Digimon Story: Cyber Sleuth**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/yes.png) | 960x544
 | PCSE00491  | **Minecraft**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png) | 706x408
